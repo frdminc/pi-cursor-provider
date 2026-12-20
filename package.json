@@ -48,7 +48,8 @@
     "typecheck": "npx tsc --noEmit",
     "test:system-prompt": "node --import ./tests/_pi-stubs.mjs tests/system-prompt-transcript.mjs",
     "test:e2big": "node tests/stdin-prompt-e2big.mjs",
-    "test": "npm run test:system-prompt && npm run test:e2big"
+    "test:native-tool-ui": "node tests/native-tool-ui.mjs",
+    "test": "npm run test:system-prompt && npm run test:e2big && npm run test:native-tool-ui"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.2",
