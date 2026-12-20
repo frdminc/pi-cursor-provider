@@ -46,8 +46,9 @@
     "lint": "npx biome check",
     "format": "npx biome check --write",
     "typecheck": "npx tsc --noEmit",
-    "test:system-prompt": "node tests/system-prompt-transcript.mjs",
-    "test": "npm run test:system-prompt"
+    "test:system-prompt": "node --import ./tests/_pi-stubs.mjs tests/system-prompt-transcript.mjs",
+    "test:e2big": "node tests/stdin-prompt-e2big.mjs",
+    "test": "npm run test:system-prompt && npm run test:e2big"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.2",
